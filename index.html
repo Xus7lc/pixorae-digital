@@ -6,11 +6,20 @@
   <title>PIXORAE Digital | Melbourne Website &amp; Google Search Tune-Up</title>
   <meta name="description" content="Fixed AU$490 (no GST) 7-business-day website and Google Search tune-up for Melbourne builders, trades and local businesses. Handled cleanly by email.">
   <link rel="canonical" href="https://digital.pixorae.com/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta property="og:title" content="PIXORAE Digital | Melbourne Website &amp; Google Search Tune-Up">
   <meta property="og:description" content="Fix your 3 priority pages, mobile quote form, and Melbourne Google Search setup in 7 business days for a flat AU$490 (no GST). Simple email workflow.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://digital.pixorae.com/">
   <meta property="og:locale" content="en_AU">
+  <meta property="og:image" content="https://digital.pixorae.com/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PIXORAE Digital: Fixed AU$490 Melbourne Website and Google Search Tune-Up in 7 Business Days">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PIXORAE Digital | Melbourne Website &amp; Google Search Tune-Up">
+  <meta name="twitter:description" content="Fix your 3 priority pages, mobile quote form, and Melbourne Google Search setup in 7 business days for a flat AU$490 (no GST). Simple email workflow.">
+  <meta name="twitter:image" content="https://digital.pixorae.com/assets/og-card.png">
   <meta name="theme-color" content="#0F172A">
 
   <script type="application/ld+json">
@@ -19,6 +28,7 @@
     "@type": "ProfessionalService",
     "name": "PIXORAE Digital",
     "url": "https://digital.pixorae.com/",
+    "image": "https://digital.pixorae.com/assets/og-card.png",
     "email": "digital@pixorae.com",
     "description": "Fixed-price AU$490 (no GST) 7-business-day website and Google Search tune-up for Melbourne builders, renovation companies, trades and local businesses.",
     "areaServed": {
@@ -36,6 +46,55 @@
       "@type": "Person",
       "name": "Aurora Xu"
     }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do I need to send you my website passwords?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Before we start, I email a short user-invite checklist showing how to add digital@pixorae.com as a user on your site and Google accounts. Your domain, hosting, and logins stay in your name the whole time, and you can remove my access with one click once we finish."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which website platforms do you work with?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "I work directly on existing WordPress, Shopify, Wix, and Squarespace websites. Everything is tuned on your current setup without pushing a costly rebuild or moving your hosting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is GST added on top of AU$490?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. PIXORAE Digital operates as an Australian sole trader (ABN 71 597 268 122) and is not registered for GST. The tune-up is a flat AU$490 (no GST), split into a 50% deposit (AU$245) upfront and 50% (AU$245) on handover, with a simple invoice for your records."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When do the 7 business days start?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The 7-business-day turnaround begins once both the AU$245 deposit and your site access are in place. Public holidays (including Christmas Day, Boxing Day, and New Year's Day) are not counted as business days, and I confirm your exact preview and handover dates in writing before starting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if we need extra pages or updates later?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "One revision round covering tweaks to your agreed 3 priority pages is included. If you need extra pages, new features, or a larger update later, I am happy to send a separate fixed quote with no obligation, or you can use the optional AU$350/month async maintenance plan (cancel anytime)."
+        }
+      }
+    ]
   }
   </script>
 
@@ -189,9 +248,17 @@
       gap: 36px;
       align-items: start;
     }
+    .hero-grid > *,
+    .fixes-grid > *,
+    .scope-grid > *,
+    .proof-grid > *,
+    .fit-box > * {
+      min-width: 0;
+    }
     .status-pill {
       display: inline-flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
       font-family: var(--font-mono);
       font-size: 0.76rem;
@@ -202,6 +269,7 @@
       padding: 5px 11px;
       border-radius: 999px;
       margin-bottom: 18px;
+      max-width: 100%;
     }
     .status-dot {
       width: 7px;
@@ -541,6 +609,118 @@
       min-height: 1.2em;
     }
 
+    /* Common Fixes Strip */
+    .fixes-band {
+      padding: 48px 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .fixes-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px 24px;
+      margin-bottom: 24px;
+    }
+    .fixes-header .section-title { margin-bottom: 4px; }
+    .fixes-header p {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 0.94rem;
+      max-width: 56ch;
+    }
+    .fixes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .fix-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+    .fix-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+    .fix-card h3 {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: 1.04rem;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .fix-card p {
+      margin: 0;
+      font-size: 0.89rem;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 820px;
+    }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: border-color 0.15s ease;
+    }
+    .faq-item[open] {
+      border-color: var(--border-strong);
+    }
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 20px;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.02rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      font-family: var(--font-mono);
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--accent);
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .faq-item[open] summary::after {
+      content: "\2212";
+    }
+    .faq-answer {
+      padding: 0 20px 18px;
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+      line-height: 1.62;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+    .faq-answer p { margin: 0; }
+
     /* Footer */
     .site-footer {
       padding: 28px 0;
@@ -563,7 +743,7 @@
     .footer-links a:hover { color: var(--accent); }
 
     @media (max-width: 960px) {
-      .hero-grid, .scope-grid, .proof-grid, .fit-box {
+      .hero-grid, .fixes-grid, .scope-grid, .proof-grid, .fit-box {
         grid-template-columns: 1fr;
       }
       .process-grid {
@@ -573,10 +753,13 @@
     }
     @media (max-width: 560px) {
       .hero { padding: 36px 0 44px; }
+      .fixes-band { padding: 36px 0; }
       .section { padding: 44px 0; }
       .process-grid { grid-template-columns: 1fr; }
       .fit-box { padding: 22px; }
       .brand-tag { display: none; }
+      .status-pill { border-radius: var(--radius-sm); }
+      .spec-head { flex-wrap: wrap; }
     }
   </style>
 </head>
@@ -593,6 +776,7 @@
         <a href="#scope" class="nav-hide-mobile">Scope &amp; Price</a>
         <a href="#process" class="nav-hide-mobile">How It Works</a>
         <a href="#proof" class="nav-hide-mobile">Live Proof</a>
+        <a href="#faq" class="nav-hide-mobile">FAQ</a>
         <a href="#fit-check" class="btn btn-primary btn-sm">Free Email Check</a>
       </nav>
     </div>
@@ -652,6 +836,39 @@
             </div>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <!-- Common Fixes Strip -->
+    <section class="fixes-band" id="common-fixes" aria-labelledby="common-fixes-heading">
+      <div class="container">
+        <div class="fixes-header">
+          <div>
+            <span class="section-index">COMMON FIXES WE SPOT ON MELBOURNE BUILDER SITES</span>
+            <h2 class="section-title" id="common-fixes-heading">Three quiet issues that regularly cost local builders enquiries.</h2>
+          </div>
+          <p>Real patterns we see across Melbourne builder and trade sites during free 3-point checks, and fix inside the AU$490 tune-up.</p>
+        </div>
+
+        <div class="fixes-grid">
+          <article class="fix-card">
+            <span class="fix-tag">MOBILE QUOTE FLOW</span>
+            <h3>Quote forms blocked by badges or popups</h3>
+            <p>Floating review widgets, chat icons, or sticky bars sitting over the Name or Submit fields on phones, stopping homeowners from sending a quote request.</p>
+          </article>
+
+          <article class="fix-card">
+            <span class="fix-tag">MELBOURNE SEARCH</span>
+            <h3>Missing suburb titles &amp; LocalBusiness schema</h3>
+            <p>Generic &ldquo;Home&rdquo; or &ldquo;Services&rdquo; page titles and missing structured data that leave Google guessing which Melbourne suburbs and building services you cover.</p>
+          </article>
+
+          <article class="fix-card">
+            <span class="fix-tag">TRACKING &amp; LINKS</span>
+            <h3>Unverified tracking &amp; 404 contact pages</h3>
+            <p>Broken contact routes, unsubmitted sitemaps, or missing GA4 form and phone-click tracking, leaving you unsure whether your website enquiries are getting through.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -783,12 +1000,60 @@
       </div>
     </section>
 
-    <!-- 04 / Free 3-Point Fit Check -->
+    <!-- 04 / Common Questions -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <span class="section-index">04 / COMMON QUESTIONS</span>
+        <h2 class="section-title" id="faq-heading">Quick answers before you book.</h2>
+        <p class="section-sub">
+          Straightforward answers to the questions Melbourne builders and trade owners ask most often.
+        </p>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Do I need to send you my website passwords?</summary>
+            <div class="faq-answer">
+              <p>No. Before we start, I email a short user-invite checklist showing how to add <strong>digital@pixorae.com</strong> as a user on your site and Google accounts. Your domain, hosting, and logins stay in your name the whole time, and you can remove my access with one click once we finish.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which website platforms do you work with?</summary>
+            <div class="faq-answer">
+              <p>I work directly on existing WordPress, Shopify, Wix, and Squarespace websites. Everything is tuned on your current setup without pushing a costly rebuild or moving your hosting.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is GST added on top of AU$490?</summary>
+            <div class="faq-answer">
+              <p>No. PIXORAE Digital operates as an Australian sole trader (ABN 71 597 268 122) and is not registered for GST. The tune-up is a flat <strong>AU$490 (no GST)</strong>, split into a 50% deposit (AU$245) upfront and 50% (AU$245) on handover, with a simple invoice for your records.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>When do the 7 business days start?</summary>
+            <div class="faq-answer">
+              <p>The 7-business-day turnaround begins once both the AU$245 deposit and your site access are in place. Public holidays (including Christmas Day, Boxing Day, and New Year's Day) are not counted as business days, and I confirm your exact preview and handover dates in writing before starting.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What if we need extra pages or updates later?</summary>
+            <div class="faq-answer">
+              <p>One revision round covering tweaks to your agreed 3 priority pages is included. If you need extra pages, new features, or a larger update later, I am happy to send a separate fixed quote with no obligation, or you can use the optional AU$350/month async maintenance plan (cancel anytime).</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Free 3-Point Fit Check -->
     <section class="section" id="fit-check">
       <div class="container">
         <div class="fit-box">
           <div class="fit-copy">
-            <span class="section-index">04 / START WITH ZERO RISK</span>
+            <span class="section-index">05 / START WITH ZERO RISK</span>
             <h2>Request a Free 3-Point Email Check for Your Website.</h2>
             <p>
               Not sure if your website actually needs a tune-up? Send your URL and suburb. Within 24&ndash;48 hours I will email back 3 concrete findings on your mobile quote flow, Google indexing, and suburb titles.
